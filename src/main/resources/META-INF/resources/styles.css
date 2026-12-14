@@ -1,0 +1,495 @@
+/* =========================================================
+   Cashflow Global Styles & Vaadin Lumo Overrides
+   ========================================================= */
+
+:root {
+    --cf-primary: #2563EB;
+    --cf-primary-dark: #1D4ED8;
+    --cf-bg: #F8FAFC;
+    --cf-footer-bg: #F3F4F6;
+    --cf-border: #E2E8F0;
+    --cf-income: #16A34A;
+    --cf-expense: #DC2626;
+}
+
+body {
+    background-color: var(--cf-bg);
+}
+
+/* Hover Pointer Rules */
+vaadin-button,
+vaadin-menu-bar-item,
+vaadin-context-menu-item,
+vaadin-tab,
+vaadin-drawer-toggle,
+vaadin-upload vaadin-button,
+vaadin-grid-sorter,
+a[routerlink],
+.nav-link,
+.clickable-proof {
+    cursor: pointer !important;
+}
+
+vaadin-button[disabled],
+vaadin-menu-bar-item[disabled],
+vaadin-context-menu-item[disabled] {
+    cursor: not-allowed !important;
+}
+
+/* Global Vaadin Loading Indicator Bar */
+.v-loading-indicator {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    z-index: 99999;
+    background: linear-gradient(90deg, #2563EB, #38BDF8, #2563EB);
+    background-size: 200% 100%;
+    box-shadow: 0 0 12px rgba(37, 99, 235, 0.75);
+    animation: cf-loading-glow 1.2s linear infinite;
+}
+
+@keyframes cf-loading-glow {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Auth Pages */
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #EFF6FF 0%, #F8FAFC 100%);
+    padding: 1.5rem;
+}
+
+.auth-card {
+    width: min(430px, 100%);
+    background: #FFFFFF;
+    border-radius: 14px;
+    border: 1px solid var(--cf-border);
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    padding: 2rem;
+}
+
+/* Page Card & Summary Cards */
+.page-card {
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid var(--cf-border);
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1rem;
+    width: 100%;
+}
+
+.summary-card {
+    background: #FFFFFF;
+    border: 1px solid var(--cf-border);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.summary-card-label {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.summary-card-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.summary-card-value.income {
+    color: var(--cf-income);
+}
+
+.summary-card-value.expense {
+    color: var(--cf-expense);
+}
+
+.summary-card-value.balance {
+    color: var(--cf-primary);
+}
+
+/* Transaction Type Badges */
+.type-badge {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.type-badge.income {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+.type-badge.expense {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+/* Modal Header & Footer Requirements */
+vaadin-dialog-overlay::part(header) {
+    background-color: var(--cf-primary);
+    color: #FFFFFF;
+    padding: 0.85rem 1.25rem;
+}
+
+vaadin-dialog-overlay::part(footer) {
+    background-color: var(--cf-footer-bg);
+    border-top: 1px solid #E5E7EB;
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cashflow-modal-header {
+    background-color: var(--cf-primary);
+    color: #FFFFFF;
+    width: 100%;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.modal-header-badge {
+    background-color: rgba(255, 255, 255, 0.22);
+    color: #FFFFFF;
+    padding: 0.15rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.modal-header-title {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.cashflow-modal-footer {
+    background-color: var(--cf-footer-bg);
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+/* Image Preview Zoom */
+.proof-thumbnail {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--cf-border);
+    cursor: pointer;
+}
+
+.zoom-preview-container {
+    width: 100%;
+    max-height: 65vh;
+    overflow: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+    background: #F8FAFC;
+    border-radius: 8px;
+}
+
+.zoomable-preview-image {
+    max-width: 100%;
+    max-height: 55vh;
+    object-fit: contain;
+    cursor: zoom-in;
+    transform-origin: center center;
+    transition: transform 0.2s ease;
+    border-radius: 6px;
+}
+
+.zoomable-preview-image.zoomed {
+    cursor: zoom-out;
+}
+
+vaadin-connection-indicator:not([reconnecting]):not([offline]) .v-status-message {
+    display: none;
+}
+
+/* =========================================================
+   Kos Putri theme: sidebar, dashboard cards and chart
+   ========================================================= */
+vaadin-app-layout::part(drawer) {
+    background: #FFFFFF;
+    border-right: 1px solid var(--cf-border);
+}
+
+vaadin-app-layout::part(navbar) {
+    background: #FFFFFF;
+    box-shadow: 0 1px 0 var(--cf-border);
+}
+
+.kos-brand {
+    display: block;
+    padding: 1.1rem 1.25rem 0.6rem;
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    color: var(--cf-primary);
+}
+
+.kos-nav-section {
+    display: block;
+    padding: 1rem 1.25rem 0.35rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    color: #94A3B8;
+}
+
+.nav-link {
+    display: block;
+    margin: 2px 0.75rem;
+    padding: 0.6rem 0.85rem;
+    border-radius: 10px;
+    font-weight: 500;
+    color: #334155;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    background: #F1F5F9;
+}
+
+.nav-link[highlight] {
+    background: #E0EAFF;
+    color: var(--cf-primary);
+    font-weight: 700;
+}
+
+.kos-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    width: 100%;
+}
+
+.kos-stat {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 1.25rem;
+    border-radius: 14px;
+    color: #FFFFFF;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+
+.kos-stat.purple {
+    background: linear-gradient(135deg, #7C3AED, #4F46E5);
+}
+
+.kos-stat.orange {
+    background: linear-gradient(135deg, #F59E0B, #FCD34D);
+}
+
+.kos-stat.green {
+    background: linear-gradient(135deg, #10B981, #84CC16);
+}
+
+.kos-stat.red {
+    background: linear-gradient(135deg, #E11D48, #F97316);
+}
+
+.kos-stat-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+}
+
+.kos-stat-label {
+    font-size: 0.85rem;
+    opacity: 0.95;
+}
+
+.kos-stat-value {
+    font-size: 1.6rem;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.kos-stat-sub {
+    font-size: 0.75rem;
+    opacity: 0.95;
+}
+
+.kos-stat-icon {
+    font-size: 2.4rem;
+    opacity: 0.9;
+}
+
+.kos-chart-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.kos-chart-title {
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #0F172A;
+}
+
+.kos-legend {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.8rem;
+    color: #475569;
+}
+
+.kos-legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 0.35rem;
+    border-radius: 2px;
+}
+
+.kos-legend-dot.income {
+    background: #22C55E;
+}
+
+.kos-legend-dot.expense {
+    background: #EF4444;
+}
+
+.kos-chart {
+    display: flex;
+    width: 100%;
+    height: 280px;
+    margin-top: 0.5rem;
+}
+
+.kos-chart-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    min-width: 58px;
+    padding: 0 0.5rem 28px 0;
+    font-size: 0.72rem;
+    color: #64748B;
+}
+
+.kos-chart-plot {
+    display: flex;
+    flex: 1;
+    min-width: 0;
+}
+
+.kos-chart-col {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.kos-chart-bars {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 3px;
+    padding: 0 4px;
+    border-top: 1px solid #E5E7EB;
+    border-bottom: 1px solid #CBD5E1;
+    background-image: linear-gradient(to top, #E5E7EB 1px, transparent 1px);
+    background-size: 100% 25%;
+}
+
+.kos-bar {
+    width: 36%;
+    max-width: 26px;
+    border-radius: 4px 4px 0 0;
+}
+
+.kos-bar.income {
+    background: #22C55E;
+}
+
+.kos-bar.expense {
+    background: #EF4444;
+}
+
+.kos-chart-label {
+    height: 28px;
+    padding-top: 6px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: #64748B;
+}
+
+.kos-year-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    width: 100%;
+    margin-top: 0.75rem;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.kos-year-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+    padding: 0.9rem 1rem;
+    text-align: center;
+}
+
+.kos-year-tile.blue {
+    background: #E0F2FE;
+}
+
+.kos-year-tile.yellow {
+    background: #FEF9C3;
+}
+
+.kos-year-tile.green {
+    background: #DCFCE7;
+}
+
+.kos-year-tile.red {
+    background: #FEE2E2;
+}
+
+.kos-year-value {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #0F172A;
+}
+
+.kos-year-label {
+    font-size: 0.78rem;
+    color: #475569;
+}

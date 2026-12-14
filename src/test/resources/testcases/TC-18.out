@@ -1,0 +1,129 @@
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+10 | Bonus proyek | Rp 500000 | Pemasukan
+11 | Investasi | Rp 1000000 | Pemasukan
+12 | Zakat | Rp 100000 | Pengeluaran
+13 | Pajak | Rp 50000 | Pengeluaran
+14 | Dividen | Rp 150000 | Pemasukan
+15 | Jual barang | Rp 250000 | Pemasukan
+16 | Parkir | Rp 5000 | Pengeluaran
+Saldo: Rp 5995000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Tambah Pemasukan]
+Keterangan (x Jika Batal) : Jumlah : Berhasil menambah transaksi: 17 | Hadiah | Rp 50000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+10 | Bonus proyek | Rp 500000 | Pemasukan
+11 | Investasi | Rp 1000000 | Pemasukan
+12 | Zakat | Rp 100000 | Pengeluaran
+13 | Pajak | Rp 50000 | Pengeluaran
+14 | Dividen | Rp 150000 | Pemasukan
+15 | Jual barang | Rp 250000 | Pemasukan
+16 | Parkir | Rp 5000 | Pengeluaran
+17 | Hadiah | Rp 50000 | Pemasukan
+Saldo: Rp 6045000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Hadiah"
+17 | Hadiah | Rp 50000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+10 | Bonus proyek | Rp 500000 | Pemasukan
+11 | Investasi | Rp 1000000 | Pemasukan
+12 | Zakat | Rp 100000 | Pengeluaran
+13 | Pajak | Rp 50000 | Pengeluaran
+14 | Dividen | Rp 150000 | Pemasukan
+15 | Jual barang | Rp 250000 | Pemasukan
+16 | Parkir | Rp 5000 | Pengeluaran
+17 | Hadiah | Rp 50000 | Pemasukan
+Saldo: Rp 6045000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Hapus Transaksi]
+ID Transaksi (x Jika Batal) : [!] Gagal menghapus transaksi dengan ID: 18.
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+10 | Bonus proyek | Rp 500000 | Pemasukan
+11 | Investasi | Rp 1000000 | Pemasukan
+12 | Zakat | Rp 100000 | Pengeluaran
+13 | Pajak | Rp 50000 | Pengeluaran
+14 | Dividen | Rp 150000 | Pemasukan
+15 | Jual barang | Rp 250000 | Pemasukan
+16 | Parkir | Rp 5000 | Pengeluaran
+17 | Hadiah | Rp 50000 | Pemasukan
+Saldo: Rp 6045000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Parkir"
+16 | Parkir | Rp 5000 | Pengeluaran
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+10 | Bonus proyek | Rp 500000 | Pemasukan
+11 | Investasi | Rp 1000000 | Pemasukan
+12 | Zakat | Rp 100000 | Pengeluaran
+13 | Pajak | Rp 50000 | Pengeluaran
+14 | Dividen | Rp 150000 | Pemasukan
+15 | Jual barang | Rp 250000 | Pemasukan
+16 | Parkir | Rp 5000 | Pengeluaran
+17 | Hadiah | Rp 50000 | Pemasukan
+Saldo: Rp 6045000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih :

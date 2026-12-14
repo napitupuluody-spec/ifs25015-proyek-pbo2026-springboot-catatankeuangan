@@ -1,0 +1,59 @@
+Daftar Transaksi:
+- Belum ada transaksi!
+Saldo: Rp 0
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Reset Data]
+Apakah Anda yakin ingin menghapus semua data? (y/n) : Berhasil menghapus semua data transaksi.
+
+Daftar Transaksi:
+- Belum ada transaksi!
+Saldo: Rp 0
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Tambah Pemasukan]
+Keterangan (x Jika Batal) : Jumlah : Berhasil menambah transaksi: 1 | Gaji bulanan | Rp 5000000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+Saldo: Rp 5000000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Tambah Pengeluaran]
+Keterangan (x Jika Batal) : Jumlah : Berhasil menambah transaksi: 2 | Beli makan | Rp 25000 | Pengeluaran
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+2 | Beli makan | Rp 25000 | Pengeluaran
+Saldo: Rp 4975000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih :

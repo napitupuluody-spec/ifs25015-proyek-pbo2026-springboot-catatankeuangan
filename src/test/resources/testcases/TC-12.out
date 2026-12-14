@@ -1,0 +1,97 @@
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+9 | Listrik | Rp 150000 | Pengeluaran
+Saldo: Rp 4100000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Tambah Pemasukan]
+Keterangan (x Jika Batal) : Jumlah : Berhasil menambah transaksi: 10 | Bonus proyek | Rp 500000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+9 | Listrik | Rp 150000 | Pengeluaran
+10 | Bonus proyek | Rp 500000 | Pemasukan
+Saldo: Rp 4600000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Bonus"
+10 | Bonus proyek | Rp 500000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+9 | Listrik | Rp 150000 | Pengeluaran
+10 | Bonus proyek | Rp 500000 | Pemasukan
+Saldo: Rp 4600000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Hapus Transaksi]
+ID Transaksi (x Jika Batal) : Berhasil menghapus transaksi.
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+10 | Bonus proyek | Rp 500000 | Pemasukan
+Saldo: Rp 4750000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Bonus"
+10 | Bonus proyek | Rp 500000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+5 | Cashback | Rp 50000 | Pemasukan
+6 | Sewa kos | Rp 1000000 | Pengeluaran
+7 | Hibah | Rp 200000 | Pemasukan
+10 | Bonus proyek | Rp 500000 | Pemasukan
+Saldo: Rp 4750000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih :

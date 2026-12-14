@@ -1,0 +1,112 @@
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+2 | Beli makan | Rp 25000 | Pengeluaran
+Saldo: Rp 4975000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Tambah Pemasukan]
+Keterangan (x Jika Batal) : Jumlah : Berhasil menambah transaksi: 3 | Freelance | Rp 1500000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+2 | Beli makan | Rp 25000 | Pengeluaran
+3 | Freelance | Rp 1500000 | Pemasukan
+Saldo: Rp 6475000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Tambah Pengeluaran]
+Keterangan (x Jika Batal) : Jumlah : Berhasil menambah transaksi: 4 | Transport | Rp 50000 | Pengeluaran
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+2 | Beli makan | Rp 25000 | Pengeluaran
+3 | Freelance | Rp 1500000 | Pemasukan
+4 | Transport | Rp 50000 | Pengeluaran
+Saldo: Rp 6425000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Freelance"
+3 | Freelance | Rp 1500000 | Pemasukan
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+2 | Beli makan | Rp 25000 | Pengeluaran
+3 | Freelance | Rp 1500000 | Pemasukan
+4 | Transport | Rp 50000 | Pengeluaran
+Saldo: Rp 6425000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Urutkan Transaksi]
+1. Jumlah (Terkecil)
+2. Jumlah (Terbesar)
+3. Pemasukan Dulu
+4. Pengeluaran Dulu
+x. Batal
+Pilih : Daftar Transaksi (Terurut):
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+3 | Freelance | Rp 1500000 | Pemasukan
+4 | Transport | Rp 50000 | Pengeluaran
+2 | Beli makan | Rp 25000 | Pengeluaran
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+2 | Beli makan | Rp 25000 | Pengeluaran
+3 | Freelance | Rp 1500000 | Pemasukan
+4 | Transport | Rp 50000 | Pengeluaran
+Saldo: Rp 6425000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : Saldo saat ini: Rp 6425000
+
+Daftar Transaksi:
+1 | Gaji bulanan | Rp 5000000 | Pemasukan
+2 | Beli makan | Rp 25000 | Pengeluaran
+3 | Freelance | Rp 1500000 | Pemasukan
+4 | Transport | Rp 50000 | Pengeluaran
+Saldo: Rp 6425000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih :

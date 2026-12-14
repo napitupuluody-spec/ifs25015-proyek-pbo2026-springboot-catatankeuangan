@@ -1,0 +1,106 @@
+Daftar Transaksi:
+- Belum ada transaksi!
+Saldo: Rp 0
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Modal"
+- Transaksi tidak ditemukan!
+
+Daftar Transaksi:
+- Belum ada transaksi!
+Saldo: Rp 0
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Tambah Pemasukan]
+Keterangan (x Jika Batal) : Jumlah : Berhasil menambah transaksi: 1 | Modal Awal | Rp 10000000 | Pemasukan
+
+Daftar Transaksi:
+1 | Modal Awal | Rp 10000000 | Pemasukan
+Saldo: Rp 10000000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Modal"
+1 | Modal Awal | Rp 10000000 | Pemasukan
+
+Daftar Transaksi:
+1 | Modal Awal | Rp 10000000 | Pemasukan
+Saldo: Rp 10000000
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Hapus Transaksi]
+ID Transaksi (x Jika Batal) : Berhasil menghapus transaksi.
+
+Daftar Transaksi:
+- Belum ada transaksi!
+Saldo: Rp 0
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Cari Transaksi]
+Kata Kunci (x Jika Batal) : Hasil Pencarian: "Modal"
+- Transaksi tidak ditemukan!
+
+Daftar Transaksi:
+- Belum ada transaksi!
+Saldo: Rp 0
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih : [Reset Data]
+Apakah Anda yakin ingin menghapus semua data? (y/n) : Berhasil menghapus semua data transaksi.
+
+Daftar Transaksi:
+- Belum ada transaksi!
+Saldo: Rp 0
+Menu:
+1. Tambah Pemasukan
+2. Tambah Pengeluaran
+3. Cari
+4. Urutkan
+5. Lihat Saldo
+6. Hapus
+7. Reset Data
+x. Keluar
+Pilih :
