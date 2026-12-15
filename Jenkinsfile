@@ -194,7 +194,10 @@ pipeline {
                         -x ".trivy-cache/*" \
                         -x "trivy.yaml" \
                         -x "latest-app.zip" \
-                        -x "trivy-results.sarif"
+                        -x "trivy-results.sarif" \
+                        -x ".scannerwork/*" \
+                        -x "-" \
+                        -x "*.log"
 
                     echo "=== Application Package Created ==="
 
@@ -318,6 +321,7 @@ pipeline {
 
                     def redeployResponse = sh(
                         script: '''
+                            set +x
                             set -e
 
                             curl -sS --fail-with-body \
@@ -366,6 +370,7 @@ pipeline {
 
                         def progressResponse = sh(
                             script: '''
+                                set +x
                                 set -e
 
                                 curl -sS --fail-with-body \
@@ -378,9 +383,6 @@ pipeline {
                             ''',
                             returnStdout: true
                         ).trim()
-
-                        echo "Progress Response:"
-                        echo progressResponse
 
                         // ==================================================
                         // PARSE JSON
@@ -400,6 +402,12 @@ pipeline {
 
                         echo "Deployment Status: ${deploymentStatus}"
 
+                        // Cetak hanya 3 baris terakhir log deployment (bukan seluruh log)
+                        def logLines = (json?.data?.log ?: '').toString().readLines()
+                        if (logLines) {
+                            echo "Last log: " + logLines.takeRight(3).join(' | ')
+                        }
+
                         // ==================================================
                         // SUCCESS
                         // ==================================================
@@ -418,7 +426,7 @@ pipeline {
                         // FAIL
                         // ==================================================
 
-                        if (deploymentStatus == 'FAIL') {
+                        if (deploymentStatus in ['FAIL', 'FAILED', 'FAILURE', 'ERROR']) {
 
                             echo ""
                             echo "=========================================="
